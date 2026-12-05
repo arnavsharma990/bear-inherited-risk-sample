@@ -47,13 +47,13 @@ Requires Python 3.11 or newer. There are no third-party Python packages.
 python3 analyze.py
 ```
 
-Outputs:
+`analyze.py` writes:
 
 - `results.json` - full per-root data, including every dependency and its score
 - `report.txt` - short readable report
-- `sbom.cdx.json` - Syft CycloneDX SBOM for the virtual environment
-- `syft-comparison.txt` - graph-versus-SBOM comparison
-- `guac-verification.json` - GUAC package and edge verification
+
+The Syft and GUAC steps add `sbom.cdx.json`, `syft-comparison.txt`, and
+`guac-verification.json`.
 
 Responses are cached in `cache/` so reruns are fast. Delete `cache/` to fetch
 fresh data.
