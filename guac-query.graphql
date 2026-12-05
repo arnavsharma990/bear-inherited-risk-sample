@@ -1,0 +1,37 @@
+# Query used by guac_verify.py against a local GUAC v1.1.0 backend.
+# Start with:
+#   guacgql --gql-backend keyvalue --gql-listen-port 18787
+# Ingest with:
+#   guacone collect --gql-addr http://127.0.0.1:18787/query files sbom.cdx.json
+
+{
+  packages(pkgSpec: {}) {
+    namespaces {
+      names {
+        versions {
+          purl
+        }
+      }
+    }
+  }
+  IsDependency(isDependencySpec: {}) {
+    package {
+      namespaces {
+        names {
+          versions {
+            purl
+          }
+        }
+      }
+    }
+    dependencyPackage {
+      namespaces {
+        names {
+          versions {
+            purl
+          }
+        }
+      }
+    }
+  }
+}

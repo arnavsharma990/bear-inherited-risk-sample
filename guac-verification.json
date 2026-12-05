@@ -1,0 +1,13 @@
+{
+  "endpoint": "http://127.0.0.1:18787/query",
+  "expected_package_versions": 13,
+  "returned_package_versions": 14,
+  "missing_package_versions": [],
+  "expected_dependency_edges": 12,
+  "returned_dependency_edges": 25,
+  "missing_dependency_edges": [],
+  "extra_package_versions": [
+    "pkg:guac/cdx/.venv"
+  ],
+  "verified": true
+}

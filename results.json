@@ -1,0 +1,2411 @@
+{
+  "collected_at": "2026-12-05T16:02:15.805376Z",
+  "sample": [
+    [
+      "PYPI",
+      "flask",
+      "3.1.3"
+    ],
+    [
+      "PYPI",
+      "requests",
+      "2.34.2"
+    ],
+    [
+      "NPM",
+      "express",
+      "5.3.0"
+    ]
+  ],
+  "results": [
+    {
+      "root": "pkg:pypi/flask@3.1.3",
+      "status": "ok",
+      "root_repo": {
+        "status": "mapped",
+        "repo": "github.com/pallets/flask"
+      },
+      "root_score": 7.1,
+      "stats": {
+        "dependencies": 6,
+        "direct": 6,
+        "transitive": 0,
+        "unknown_scores": 3,
+        "low_scores": 0,
+        "osv_matches": 0,
+        "unknown_osv": 0,
+        "graph_error": ""
+      },
+      "low_score_dependencies": [],
+      "osv_dependencies": [],
+      "weak": [],
+      "dependencies": [
+        {
+          "purl": "pkg:pypi/blinker@1.9.0",
+          "system": "PYPI",
+          "name": "blinker",
+          "version": "1.9.0",
+          "depth": 1,
+          "relation": "DIRECT",
+          "repo": {
+            "status": "mapped",
+            "repo": "github.com/pallets-eco/blinker"
+          },
+          "score": null,
+          "checks": {},
+          "osv": {
+            "status": "ok",
+            "ids": []
+          }
+        },
+        {
+          "purl": "pkg:pypi/click@8.5.1",
+          "system": "PYPI",
+          "name": "click",
+          "version": "8.5.1",
+          "depth": 1,
+          "relation": "DIRECT",
+          "repo": {
+            "status": "mapped",
+            "repo": "github.com/pallets/click"
+          },
+          "score": null,
+          "checks": {},
+          "osv": {
+            "status": "ok",
+            "ids": []
+          }
+        },
+        {
+          "purl": "pkg:pypi/itsdangerous@2.2.0",
+          "system": "PYPI",
+          "name": "itsdangerous",
+          "version": "2.2.0",
+          "depth": 1,
+          "relation": "DIRECT",
+          "repo": {
+            "status": "mapped",
+            "repo": "github.com/pallets/itsdangerous"
+          },
+          "score": 5.4,
+          "checks": {
+            "Maintained": 0.0,
+            "Dangerous-Workflow": 10.0,
+            "Code-Review": 0.0,
+            "Binary-Artifacts": 10.0,
+            "Pinned-Dependencies": 8.0,
+            "Token-Permissions": 0.0,
+            "CII-Best-Practices": 0.0,
+            "Fuzzing": 10.0,
+            "License": 10.0,
+            "Signed-Releases": 10.0,
+            "Branch-Protection": 3.0,
+            "Security-Policy": 9.0,
+            "SAST": 0.0
+          },
+          "osv": {
+            "status": "ok",
+            "ids": []
+          }
+        },
+        {
+          "purl": "pkg:pypi/jinja2@3.1.6",
+          "system": "PYPI",
+          "name": "jinja2",
+          "version": "3.1.6",
+          "depth": 1,
+          "relation": "DIRECT",
+          "repo": {
+            "status": "mapped",
+            "repo": "github.com/pallets/jinja"
+          },
+          "score": 5.9,
+          "checks": {
+            "Code-Review": 0.0,
+            "Maintained": 5.0,
+            "Binary-Artifacts": 10.0,
+            "Dangerous-Workflow": 10.0,
+            "Token-Permissions": 0.0,
+            "Pinned-Dependencies": 8.0,
+            "CII-Best-Practices": 0.0,
+            "Fuzzing": 10.0,
+            "License": 10.0,
+            "Signed-Releases": 10.0,
+            "Security-Policy": 9.0,
+            "Branch-Protection": 3.0,
+            "SAST": 0.0
+          },
+          "osv": {
+            "status": "ok",
+            "ids": []
+          }
+        },
+        {
+          "purl": "pkg:pypi/markupsafe@3.0.4",
+          "system": "PYPI",
+          "name": "markupsafe",
+          "version": "3.0.4",
+          "depth": 1,
+          "relation": "DIRECT",
+          "repo": {
+            "status": "mapped",
+            "repo": "github.com/pallets/markupsafe"
+          },
+          "score": 7.3,
+          "checks": {
+            "Code-Review": 2.0,
+            "Maintained": 10.0,
+            "Binary-Artifacts": 10.0,
+            "Dangerous-Workflow": 10.0,
+            "Token-Permissions": 10.0,
+            "Pinned-Dependencies": 9.0,
+            "CII-Best-Practices": 0.0,
+            "Fuzzing": 10.0,
+            "License": 10.0,
+            "Security-Policy": 9.0,
+            "Packaging": 10.0,
+            "Branch-Protection": 3.0,
+            "Signed-Releases": 6.0,
+            "SAST": 0.0
+          },
+          "osv": {
+            "status": "ok",
+            "ids": []
+          }
+        },
+        {
+          "purl": "pkg:pypi/werkzeug@3.1.9",
+          "system": "PYPI",
+          "name": "werkzeug",
+          "version": "3.1.9",
+          "depth": 1,
+          "relation": "DIRECT",
+          "repo": {
+            "status": "mapped",
+            "repo": "github.com/pallets/werkzeug"
+          },
+          "score": null,
+          "checks": {},
+          "osv": {
+            "status": "ok",
+            "ids": []
+          }
+        }
+      ]
+    },
+    {
+      "root": "pkg:pypi/requests@2.34.2",
+      "status": "ok",
+      "root_repo": {
+        "status": "mapped",
+        "repo": "github.com/psf/requests"
+      },
+      "root_score": 7.7,
+      "stats": {
+        "dependencies": 4,
+        "direct": 4,
+        "transitive": 0,
+        "unknown_scores": 1,
+        "low_scores": 0,
+        "osv_matches": 0,
+        "unknown_osv": 0,
+        "graph_error": ""
+      },
+      "low_score_dependencies": [],
+      "osv_dependencies": [],
+      "weak": [],
+      "dependencies": [
+        {
+          "purl": "pkg:pypi/certifi@2026.10.23",
+          "system": "PYPI",
+          "name": "certifi",
+          "version": "2026.10.23",
+          "depth": 1,
+          "relation": "DIRECT",
+          "repo": {
+            "status": "mapped",
+            "repo": "github.com/certifi/python-certifi"
+          },
+          "score": null,
+          "checks": {},
+          "osv": {
+            "status": "ok",
+            "ids": []
+          }
+        },
+        {
+          "purl": "pkg:pypi/charset-normalizer@3.5.2",
+          "system": "PYPI",
+          "name": "charset-normalizer",
+          "version": "3.5.2",
+          "depth": 1,
+          "relation": "DIRECT",
+          "repo": {
+            "status": "mapped",
+            "repo": "github.com/jawah/charset_normalizer"
+          },
+          "score": 9.0,
+          "checks": {
+            "Maintained": 10.0,
+            "Code-Review": 3.0,
+            "Security-Policy": 10.0,
+            "Binary-Artifacts": 10.0,
+            "Dependency-Update-Tool": 10.0,
+            "Dangerous-Workflow": 10.0,
+            "Pinned-Dependencies": 8.0,
+            "Token-Permissions": 10.0,
+            "CII-Best-Practices": 5.0,
+            "Packaging": 10.0,
+            "Fuzzing": 10.0,
+            "Vulnerabilities": 10.0,
+            "Signed-Releases": 10.0,
+            "License": 10.0,
+            "SAST": 10.0,
+            "Branch-Protection": 8.0,
+            "CI-Tests": 10.0,
+            "Contributors": 6.0
+          },
+          "osv": {
+            "status": "ok",
+            "ids": []
+          }
+        },
+        {
+          "purl": "pkg:pypi/idna@3.20.0",
+          "system": "PYPI",
+          "name": "idna",
+          "version": "3.20.0",
+          "depth": 1,
+          "relation": "DIRECT",
+          "repo": {
+            "status": "mapped",
+            "repo": "github.com/kjd/idna"
+          },
+          "score": 8.7,
+          "checks": {
+            "Dependency-Update-Tool": 10.0,
+            "Security-Policy": 10.0,
+            "Maintained": 10.0,
+            "Dangerous-Workflow": 10.0,
+            "Binary-Artifacts": 10.0,
+            "Code-Review": 4.0,
+            "Pinned-Dependencies": 9.0,
+            "Token-Permissions": 10.0,
+            "Vulnerabilities": 10.0,
+            "CII-Best-Practices": 0.0,
+            "License": 10.0,
+            "Packaging": 10.0,
+            "Fuzzing": 10.0,
+            "Signed-Releases": 8.0,
+            "SAST": 4.0,
+            "CI-Tests": 9.0,
+            "Contributors": 10.0
+          },
+          "osv": {
+            "status": "ok",
+            "ids": []
+          }
+        },
+        {
+          "purl": "pkg:pypi/urllib3@2.8.0",
+          "system": "PYPI",
+          "name": "urllib3",
+          "version": "2.8.0",
+          "depth": 1,
+          "relation": "DIRECT",
+          "repo": {
+            "status": "mapped",
+            "repo": "github.com/urllib3/urllib3"
+          },
+          "score": 8.7,
+          "checks": {
+            "Dependency-Update-Tool": 10.0,
+            "Code-Review": 8.0,
+            "Security-Policy": 10.0,
+            "Binary-Artifacts": 10.0,
+            "Dangerous-Workflow": 10.0,
+            "Pinned-Dependencies": 8.0,
+            "Maintained": 10.0,
+            "Token-Permissions": 10.0,
+            "License": 10.0,
+            "CII-Best-Practices": 5.0,
+            "Fuzzing": 10.0,
+            "Packaging": 10.0,
+            "Branch-Protection": 5.0,
+            "Signed-Releases": 2.0,
+            "Vulnerabilities": 10.0,
+            "SAST": 10.0,
+            "CI-Tests": 10.0,
+            "Contributors": 10.0
+          },
+          "osv": {
+            "status": "ok",
+            "ids": []
+          }
+        }
+      ]
+    },
+    {
+      "root": "pkg:npm/express@5.3.0",
+      "status": "ok",
+      "root_repo": {
+        "status": "mapped",
+        "repo": "github.com/expressjs/express"
+      },
+      "root_score": 8.9,
+      "stats": {
+        "dependencies": 67,
+        "direct": 28,
+        "transitive": 39,
+        "unknown_scores": 17,
+        "low_scores": 20,
+        "osv_matches": 0,
+        "unknown_osv": 0,
+        "graph_error": ""
+      },
+      "low_score_dependencies": [
+        {
+          "purl": "pkg:npm/ee-first@1.1.1",
+          "score": 2.0,
+          "repo": "github.com/jonathanong/ee-first"
+        },
+        {
+          "purl": "pkg:npm/escape-html@1.0.3",
+          "score": 2.0,
+          "repo": "github.com/component/escape-html"
+        },
+        {
+          "purl": "pkg:npm/unpipe@1.0.0",
+          "score": 2.0,
+          "repo": "github.com/stream-utils/unpipe"
+        },
+        {
+          "purl": "pkg:npm/cookie-signature@1.2.2",
+          "score": 2.3,
+          "repo": "github.com/visionmedia/node-cookie-signature"
+        },
+        {
+          "purl": "pkg:npm/bytes@3.1.2",
+          "score": 2.8,
+          "repo": "github.com/visionmedia/bytes.js"
+        },
+        {
+          "purl": "pkg:npm/debug@4.4.3",
+          "score": 2.8,
+          "repo": "github.com/debug-js/debug"
+        },
+        {
+          "purl": "pkg:npm/depd@2.0.0",
+          "score": 2.8,
+          "repo": "github.com/dougwilson/nodejs-depd"
+        },
+        {
+          "purl": "pkg:npm/toidentifier@1.0.1",
+          "score": 2.8,
+          "repo": "github.com/component/toidentifier"
+        },
+        {
+          "purl": "pkg:npm/generator-function@2.0.1",
+          "score": 3.1,
+          "repo": "github.com/timothygu/generator-function"
+        },
+        {
+          "purl": "pkg:npm/setprototypeof@1.2.0",
+          "score": 3.2,
+          "repo": "github.com/wesleytodd/setprototypeof"
+        },
+        {
+          "purl": "pkg:npm/merge-descriptors@2.0.0",
+          "score": 3.4,
+          "repo": "github.com/sindresorhus/merge-descriptors"
+        },
+        {
+          "purl": "pkg:npm/inherits@2.0.4",
+          "score": 3.6,
+          "repo": "github.com/isaacs/inherits"
+        },
+        {
+          "purl": "pkg:npm/once@1.4.0",
+          "score": 3.6,
+          "repo": "github.com/isaacs/once"
+        },
+        {
+          "purl": "pkg:npm/wrappy@1.0.2",
+          "score": 3.7,
+          "repo": "github.com/npm/wrappy"
+        },
+        {
+          "purl": "pkg:npm/get-intrinsic@1.3.1",
+          "score": 3.8,
+          "repo": "github.com/ljharb/get-intrinsic"
+        },
+        {
+          "purl": "pkg:npm/gopd@1.2.0",
+          "score": 3.8,
+          "repo": "github.com/ljharb/gopd"
+        },
+        {
+          "purl": "pkg:npm/has-symbols@1.1.0",
+          "score": 3.8,
+          "repo": "github.com/inspect-js/has-symbols"
+        },
+        {
+          "purl": "pkg:npm/hasown@2.0.4",
+          "score": 3.8,
+          "repo": "github.com/inspect-js/hasown"
+        },
+        {
+          "purl": "pkg:npm/side-channel@1.1.1",
+          "score": 3.8,
+          "repo": "github.com/ljharb/side-channel"
+        },
+        {
+          "purl": "pkg:npm/is-promise@4.0.0",
+          "score": 4.1,
+          "repo": "github.com/then/is-promise"
+        }
+      ],
+      "osv_dependencies": [],
+      "weak": [
+        "pkg:npm/bytes@3.1.2",
+        "pkg:npm/cookie-signature@1.2.2",
+        "pkg:npm/debug@4.4.3",
+        "pkg:npm/depd@2.0.0",
+        "pkg:npm/ee-first@1.1.1",
+        "pkg:npm/escape-html@1.0.3",
+        "pkg:npm/generator-function@2.0.1",
+        "pkg:npm/get-intrinsic@1.3.1",
+        "pkg:npm/gopd@1.2.0",
+        "pkg:npm/has-symbols@1.1.0",
+        "pkg:npm/hasown@2.0.4",
+        "pkg:npm/inherits@2.0.4",
+        "pkg:npm/is-promise@4.0.0",
+        "pkg:npm/merge-descriptors@2.0.0",
+        "pkg:npm/once@1.4.0",
+        "pkg:npm/setprototypeof@1.2.0",
+        "pkg:npm/side-channel@1.1.1",
+        "pkg:npm/toidentifier@1.0.1",
+        "pkg:npm/unpipe@1.0.0",
+        "pkg:npm/wrappy@1.0.2"
+      ],
+      "dependencies": [
+        {
+          "purl": "pkg:npm/accepts@2.0.0",
+          "system": "NPM",
+          "name": "accepts",
+          "version": "2.0.0",
+          "depth": 1,
+          "relation": "DIRECT",
+          "repo": {
+            "status": "mapped",
+            "repo": "github.com/jshttp/accepts"
+          },
+          "score": 6.7,
+          "checks": {
+            "Maintained": 0.0,
+            "Dangerous-Workflow": 10.0,
+            "Code-Review": 5.0,
+            "Binary-Artifacts": 10.0,
+            "Token-Permissions": 10.0,
+            "Pinned-Dependencies": 7.0,
+            "Vulnerabilities": 10.0,
+            "CII-Best-Practices": 0.0,
+            "SAST": 8.0,
+            "License": 10.0,
+            "Fuzzing": 0.0,
+            "Dependency-Update-Tool": 10.0,
+            "Security-Policy": 9.0,
+            "Branch-Protection": 0.0,
+            "CI-Tests": 4.0,
+            "Contributors": 10.0
+          },
+          "osv": {
+            "status": "ok",
+            "ids": []
+          }
+        },
+        {
+          "purl": "pkg:npm/async-function@1.0.0",
+          "system": "NPM",
+          "name": "async-function",
+          "version": "1.0.0",
+          "depth": 5,
+          "relation": "INDIRECT",
+          "repo": {
+            "status": "mapped",
+            "repo": "github.com/ljharb/async-function"
+          },
+          "score": null,
+          "checks": {},
+          "osv": {
+            "status": "ok",
+            "ids": []
+          }
+        },
+        {
+          "purl": "pkg:npm/async-generator-function@1.0.0",
+          "system": "NPM",
+          "name": "async-generator-function",
+          "version": "1.0.0",
+          "depth": 5,
+          "relation": "INDIRECT",
+          "repo": {
+            "status": "mapped",
+            "repo": "github.com/ljharb/async-generator-function"
+          },
+          "score": null,
+          "checks": {},
+          "osv": {
+            "status": "ok",
+            "ids": []
+          }
+        },
+        {
+          "purl": "pkg:npm/body-parser@2.4.0",
+          "system": "NPM",
+          "name": "body-parser",
+          "version": "2.4.0",
+          "depth": 1,
+          "relation": "DIRECT",
+          "repo": {
+            "status": "mapped",
+            "repo": "github.com/expressjs/body-parser"
+          },
+          "score": 7.9,
+          "checks": {
+            "Code-Review": 6.0,
+            "Maintained": 10.0,
+            "Dangerous-Workflow": 10.0,
+            "Dependency-Update-Tool": 10.0,
+            "Binary-Artifacts": 10.0,
+            "Token-Permissions": 10.0,
+            "Pinned-Dependencies": 6.0,
+            "Vulnerabilities": 10.0,
+            "License": 10.0,
+            "CII-Best-Practices": 0.0,
+            "SAST": 9.0,
+            "Security-Policy": 10.0,
+            "Packaging": 10.0,
+            "Fuzzing": 0.0,
+            "Branch-Protection": 1.0,
+            "CI-Tests": 9.0,
+            "Contributors": 10.0
+          },
+          "osv": {
+            "status": "ok",
+            "ids": []
+          }
+        },
+        {
+          "purl": "pkg:npm/bytes@3.1.2",
+          "system": "NPM",
+          "name": "bytes",
+          "version": "3.1.2",
+          "depth": 2,
+          "relation": "INDIRECT",
+          "repo": {
+            "status": "mapped",
+            "repo": "github.com/visionmedia/bytes.js"
+          },
+          "score": 2.8,
+          "checks": {
+            "Code-Review": 0.0,
+            "Maintained": 0.0,
+            "Binary-Artifacts": 10.0,
+            "Dangerous-Workflow": 10.0,
+            "Token-Permissions": 0.0,
+            "Pinned-Dependencies": 0.0,
+            "CII-Best-Practices": 0.0,
+            "Security-Policy": 0.0,
+            "Fuzzing": 0.0,
+            "License": 10.0,
+            "SAST": 0.0,
+            "Branch-Protection": 0.0
+          },
+          "osv": {
+            "status": "ok",
+            "ids": []
+          }
+        },
+        {
+          "purl": "pkg:npm/call-bind-apply-helpers@1.0.2",
+          "system": "NPM",
+          "name": "call-bind-apply-helpers",
+          "version": "1.0.2",
+          "depth": 5,
+          "relation": "INDIRECT",
+          "repo": {
+            "status": "mapped",
+            "repo": "github.com/ljharb/call-bind-apply-helpers"
+          },
+          "score": null,
+          "checks": {},
+          "osv": {
+            "status": "ok",
+            "ids": []
+          }
+        },
+        {
+          "purl": "pkg:npm/call-bound@1.0.4",
+          "system": "NPM",
+          "name": "call-bound",
+          "version": "1.0.4",
+          "depth": 4,
+          "relation": "INDIRECT",
+          "repo": {
+            "status": "mapped",
+            "repo": "github.com/ljharb/call-bound"
+          },
+          "score": null,
+          "checks": {},
+          "osv": {
+            "status": "ok",
+            "ids": []
+          }
+        },
+        {
+          "purl": "pkg:npm/content-disposition@2.0.1",
+          "system": "NPM",
+          "name": "content-disposition",
+          "version": "2.0.1",
+          "depth": 1,
+          "relation": "DIRECT",
+          "repo": {
+            "status": "mapped",
+            "repo": "github.com/jshttp/content-disposition"
+          },
+          "score": 6.4,
+          "checks": {
+            "Code-Review": 6.0,
+            "Binary-Artifacts": 10.0,
+            "Maintained": 3.0,
+            "Dangerous-Workflow": 10.0,
+            "Pinned-Dependencies": 1.0,
+            "Token-Permissions": 10.0,
+            "CII-Best-Practices": 0.0,
+            "Vulnerabilities": 0.0,
+            "SAST": 9.0,
+            "Fuzzing": 0.0,
+            "License": 10.0,
+            "Dependency-Update-Tool": 10.0,
+            "Branch-Protection": 5.0,
+            "Security-Policy": 9.0,
+            "CI-Tests": 8.0,
+            "Contributors": 10.0
+          },
+          "osv": {
+            "status": "ok",
+            "ids": []
+          }
+        },
+        {
+          "purl": "pkg:npm/content-type@2.1.0",
+          "system": "NPM",
+          "name": "content-type",
+          "version": "2.1.0",
+          "depth": 1,
+          "relation": "DIRECT",
+          "repo": {
+            "status": "mapped",
+            "repo": "github.com/jshttp/content-type"
+          },
+          "score": 7.4,
+          "checks": {
+            "Code-Review": 5.0,
+            "Maintained": 10.0,
+            "Dangerous-Workflow": 10.0,
+            "Binary-Artifacts": 10.0,
+            "Pinned-Dependencies": 4.0,
+            "Token-Permissions": 10.0,
+            "CII-Best-Practices": 0.0,
+            "License": 10.0,
+            "Fuzzing": 0.0,
+            "Security-Policy": 9.0,
+            "Branch-Protection": 5.0,
+            "SAST": 9.0
+          },
+          "osv": {
+            "status": "ok",
+            "ids": []
+          }
+        },
+        {
+          "purl": "pkg:npm/cookie@0.7.2",
+          "system": "NPM",
+          "name": "cookie",
+          "version": "0.7.2",
+          "depth": 1,
+          "relation": "DIRECT",
+          "repo": {
+            "status": "mapped",
+            "repo": "github.com/jshttp/cookie"
+          },
+          "score": 7.9,
+          "checks": {
+            "Binary-Artifacts": 10.0,
+            "CI-Tests": 9.0,
+            "CII-Best-Practices": 0.0,
+            "Code-Review": 6.0,
+            "Contributors": 10.0,
+            "Dangerous-Workflow": 10.0,
+            "Dependency-Update-Tool": 10.0,
+            "Fuzzing": 0.0,
+            "License": 10.0,
+            "Maintained": 10.0,
+            "Pinned-Dependencies": 10.0,
+            "SAST": 9.0,
+            "Security-Policy": 9.0,
+            "Token-Permissions": 10.0,
+            "Vulnerabilities": 2.0
+          },
+          "osv": {
+            "status": "ok",
+            "ids": []
+          }
+        },
+        {
+          "purl": "pkg:npm/cookie-signature@1.2.2",
+          "system": "NPM",
+          "name": "cookie-signature",
+          "version": "1.2.2",
+          "depth": 1,
+          "relation": "DIRECT",
+          "repo": {
+            "status": "mapped",
+            "repo": "github.com/visionmedia/node-cookie-signature"
+          },
+          "score": 2.3,
+          "checks": {
+            "Code-Review": 2.0,
+            "Binary-Artifacts": 10.0,
+            "Maintained": 0.0,
+            "CII-Best-Practices": 0.0,
+            "Security-Policy": 0.0,
+            "Fuzzing": 0.0,
+            "License": 10.0,
+            "Branch-Protection": 0.0,
+            "SAST": 0.0
+          },
+          "osv": {
+            "status": "ok",
+            "ids": []
+          }
+        },
+        {
+          "purl": "pkg:npm/debug@4.4.3",
+          "system": "NPM",
+          "name": "debug",
+          "version": "4.4.3",
+          "depth": 1,
+          "relation": "DIRECT",
+          "repo": {
+            "status": "mapped",
+            "repo": "github.com/debug-js/debug"
+          },
+          "score": 2.8,
+          "checks": {
+            "Code-Review": 4.0,
+            "Binary-Artifacts": 10.0,
+            "Maintained": 1.0,
+            "CII-Best-Practices": 0.0,
+            "Security-Policy": 0.0,
+            "Fuzzing": 0.0,
+            "License": 10.0,
+            "Branch-Protection": 0.0,
+            "SAST": 0.0
+          },
+          "osv": {
+            "status": "ok",
+            "ids": []
+          }
+        },
+        {
+          "purl": "pkg:npm/depd@2.0.0",
+          "system": "NPM",
+          "name": "depd",
+          "version": "2.0.0",
+          "depth": 1,
+          "relation": "DIRECT",
+          "repo": {
+            "status": "mapped",
+            "repo": "github.com/dougwilson/nodejs-depd"
+          },
+          "score": 2.8,
+          "checks": {
+            "Binary-Artifacts": 10.0,
+            "Code-Review": 0.0,
+            "Maintained": 0.0,
+            "Dangerous-Workflow": 10.0,
+            "Token-Permissions": 0.0,
+            "SAST": 0.0,
+            "CII-Best-Practices": 0.0,
+            "Fuzzing": 0.0,
+            "Security-Policy": 0.0,
+            "License": 10.0,
+            "Branch-Protection": 0.0,
+            "Pinned-Dependencies": 0.0
+          },
+          "osv": {
+            "status": "ok",
+            "ids": []
+          }
+        },
+        {
+          "purl": "pkg:npm/dunder-proto@1.0.1",
+          "system": "NPM",
+          "name": "dunder-proto",
+          "version": "1.0.1",
+          "depth": 6,
+          "relation": "INDIRECT",
+          "repo": {
+            "status": "mapped",
+            "repo": "github.com/es-shims/dunder-proto"
+          },
+          "score": null,
+          "checks": {},
+          "osv": {
+            "status": "ok",
+            "ids": []
+          }
+        },
+        {
+          "purl": "pkg:npm/ee-first@1.1.1",
+          "system": "NPM",
+          "name": "ee-first",
+          "version": "1.1.1",
+          "depth": 2,
+          "relation": "INDIRECT",
+          "repo": {
+            "status": "mapped",
+            "repo": "github.com/jonathanong/ee-first"
+          },
+          "score": 2.0,
+          "checks": {
+            "Code-Review": 0.0,
+            "Maintained": 0.0,
+            "SAST": 0.0,
+            "Binary-Artifacts": 10.0,
+            "CII-Best-Practices": 0.0,
+            "Security-Policy": 0.0,
+            "Fuzzing": 0.0,
+            "License": 10.0,
+            "Branch-Protection": 0.0
+          },
+          "osv": {
+            "status": "ok",
+            "ids": []
+          }
+        },
+        {
+          "purl": "pkg:npm/encodeurl@2.0.1",
+          "system": "NPM",
+          "name": "encodeurl",
+          "version": "2.0.1",
+          "depth": 1,
+          "relation": "DIRECT",
+          "repo": {
+            "status": "mapped",
+            "repo": "github.com/pillarjs/encodeurl"
+          },
+          "score": 6.3,
+          "checks": {
+            "Binary-Artifacts": 10.0,
+            "Branch-Protection": 0.0,
+            "CI-Tests": 5.0,
+            "CII-Best-Practices": 0.0,
+            "Code-Review": 2.0,
+            "Contributors": 10.0,
+            "Dangerous-Workflow": 10.0,
+            "Dependency-Update-Tool": 10.0,
+            "Fuzzing": 0.0,
+            "License": 10.0,
+            "Maintained": 0.0,
+            "Pinned-Dependencies": 4.0,
+            "SAST": 8.0,
+            "Security-Policy": 9.0,
+            "Token-Permissions": 10.0,
+            "Vulnerabilities": 10.0
+          },
+          "osv": {
+            "status": "ok",
+            "ids": []
+          }
+        },
+        {
+          "purl": "pkg:npm/es-define-property@1.0.1",
+          "system": "NPM",
+          "name": "es-define-property",
+          "version": "1.0.1",
+          "depth": 2,
+          "relation": "INDIRECT",
+          "repo": {
+            "status": "mapped",
+            "repo": "github.com/ljharb/es-define-property"
+          },
+          "score": null,
+          "checks": {},
+          "osv": {
+            "status": "ok",
+            "ids": []
+          }
+        },
+        {
+          "purl": "pkg:npm/es-errors@1.3.0",
+          "system": "NPM",
+          "name": "es-errors",
+          "version": "1.3.0",
+          "depth": 3,
+          "relation": "INDIRECT",
+          "repo": {
+            "status": "mapped",
+            "repo": "github.com/ljharb/es-errors"
+          },
+          "score": null,
+          "checks": {},
+          "osv": {
+            "status": "ok",
+            "ids": []
+          }
+        },
+        {
+          "purl": "pkg:npm/es-object-atoms@1.1.2",
+          "system": "NPM",
+          "name": "es-object-atoms",
+          "version": "1.1.2",
+          "depth": 5,
+          "relation": "INDIRECT",
+          "repo": {
+            "status": "mapped",
+            "repo": "github.com/ljharb/es-object-atoms"
+          },
+          "score": null,
+          "checks": {},
+          "osv": {
+            "status": "ok",
+            "ids": []
+          }
+        },
+        {
+          "purl": "pkg:npm/escape-html@1.0.3",
+          "system": "NPM",
+          "name": "escape-html",
+          "version": "1.0.3",
+          "depth": 1,
+          "relation": "DIRECT",
+          "repo": {
+            "status": "mapped",
+            "repo": "github.com/component/escape-html"
+          },
+          "score": 2.0,
+          "checks": {
+            "SAST": 0.0,
+            "Maintained": 0.0,
+            "Code-Review": 0.0,
+            "Binary-Artifacts": 10.0,
+            "CII-Best-Practices": 0.0,
+            "Fuzzing": 0.0,
+            "Security-Policy": 0.0,
+            "License": 10.0,
+            "Branch-Protection": 0.0
+          },
+          "osv": {
+            "status": "ok",
+            "ids": []
+          }
+        },
+        {
+          "purl": "pkg:npm/etag@1.8.1",
+          "system": "NPM",
+          "name": "etag",
+          "version": "1.8.1",
+          "depth": 1,
+          "relation": "DIRECT",
+          "repo": {
+            "status": "mapped",
+            "repo": "github.com/jshttp/etag"
+          },
+          "score": 6.0,
+          "checks": {
+            "Binary-Artifacts": 10.0,
+            "Branch-Protection": 0.0,
+            "CI-Tests": 3.0,
+            "CII-Best-Practices": 0.0,
+            "Code-Review": 1.0,
+            "Contributors": 10.0,
+            "Dangerous-Workflow": 10.0,
+            "Dependency-Update-Tool": 10.0,
+            "Fuzzing": 0.0,
+            "License": 10.0,
+            "Maintained": 0.0,
+            "Pinned-Dependencies": 2.0,
+            "SAST": 7.0,
+            "Security-Policy": 9.0,
+            "Token-Permissions": 10.0,
+            "Vulnerabilities": 10.0
+          },
+          "osv": {
+            "status": "ok",
+            "ids": []
+          }
+        },
+        {
+          "purl": "pkg:npm/finalhandler@2.1.1",
+          "system": "NPM",
+          "name": "finalhandler",
+          "version": "2.1.1",
+          "depth": 1,
+          "relation": "DIRECT",
+          "repo": {
+            "status": "mapped",
+            "repo": "github.com/pillarjs/finalhandler"
+          },
+          "score": 7.1,
+          "checks": {
+            "Dependency-Update-Tool": 10.0,
+            "Code-Review": 5.0,
+            "Maintained": 5.0,
+            "Dangerous-Workflow": 10.0,
+            "Binary-Artifacts": 10.0,
+            "Pinned-Dependencies": 6.0,
+            "Token-Permissions": 10.0,
+            "CII-Best-Practices": 0.0,
+            "Vulnerabilities": 10.0,
+            "SAST": 8.0,
+            "License": 10.0,
+            "Fuzzing": 0.0,
+            "Security-Policy": 9.0,
+            "Branch-Protection": 0.0,
+            "Contributors": 10.0,
+            "CI-Tests": 6.0
+          },
+          "osv": {
+            "status": "ok",
+            "ids": []
+          }
+        },
+        {
+          "purl": "pkg:npm/forwarded@0.2.0",
+          "system": "NPM",
+          "name": "forwarded",
+          "version": "0.2.0",
+          "depth": 2,
+          "relation": "INDIRECT",
+          "repo": {
+            "status": "mapped",
+            "repo": "github.com/jshttp/forwarded"
+          },
+          "score": 5.1,
+          "checks": {
+            "Binary-Artifacts": 10.0,
+            "Code-Review": 1.0,
+            "Maintained": 0.0,
+            "Dangerous-Workflow": 10.0,
+            "Pinned-Dependencies": 2.0,
+            "Token-Permissions": 10.0,
+            "CII-Best-Practices": 0.0,
+            "Fuzzing": 0.0,
+            "License": 10.0,
+            "Security-Policy": 9.0,
+            "Branch-Protection": 0.0,
+            "SAST": 7.0
+          },
+          "osv": {
+            "status": "ok",
+            "ids": []
+          }
+        },
+        {
+          "purl": "pkg:npm/fresh@2.0.0",
+          "system": "NPM",
+          "name": "fresh",
+          "version": "2.0.0",
+          "depth": 1,
+          "relation": "DIRECT",
+          "repo": {
+            "status": "mapped",
+            "repo": "github.com/jshttp/fresh"
+          },
+          "score": 6.9,
+          "checks": {
+            "Binary-Artifacts": 10.0,
+            "Code-Review": 3.0,
+            "Maintained": 10.0,
+            "Dangerous-Workflow": 10.0,
+            "Token-Permissions": 10.0,
+            "CII-Best-Practices": 0.0,
+            "Vulnerabilities": 6.0,
+            "License": 10.0,
+            "Branch-Protection": 0.0,
+            "Fuzzing": 0.0,
+            "SAST": 7.0,
+            "Dependency-Update-Tool": 10.0,
+            "Security-Policy": 9.0,
+            "Pinned-Dependencies": 6.0,
+            "CI-Tests": 5.0,
+            "Contributors": 10.0
+          },
+          "osv": {
+            "status": "ok",
+            "ids": []
+          }
+        },
+        {
+          "purl": "pkg:npm/function-bind@1.1.2",
+          "system": "NPM",
+          "name": "function-bind",
+          "version": "1.1.2",
+          "depth": 5,
+          "relation": "INDIRECT",
+          "repo": {
+            "status": "mapped",
+            "repo": "github.com/raynos/function-bind"
+          },
+          "score": null,
+          "checks": {},
+          "osv": {
+            "status": "ok",
+            "ids": []
+          }
+        },
+        {
+          "purl": "pkg:npm/generator-function@2.0.1",
+          "system": "NPM",
+          "name": "generator-function",
+          "version": "2.0.1",
+          "depth": 5,
+          "relation": "INDIRECT",
+          "repo": {
+            "status": "mapped",
+            "repo": "github.com/timothygu/generator-function"
+          },
+          "score": 3.1,
+          "checks": {
+            "Maintained": 3.0,
+            "Binary-Artifacts": 10.0,
+            "Code-Review": 0.0,
+            "SAST": 0.0,
+            "Dangerous-Workflow": 10.0,
+            "Token-Permissions": 0.0,
+            "CII-Best-Practices": 0.0,
+            "Security-Policy": 0.0,
+            "Fuzzing": 0.0,
+            "License": 10.0,
+            "Pinned-Dependencies": 0.0,
+            "Branch-Protection": 0.0
+          },
+          "osv": {
+            "status": "ok",
+            "ids": []
+          }
+        },
+        {
+          "purl": "pkg:npm/get-intrinsic@1.3.1",
+          "system": "NPM",
+          "name": "get-intrinsic",
+          "version": "1.3.1",
+          "depth": 4,
+          "relation": "INDIRECT",
+          "repo": {
+            "status": "mapped",
+            "repo": "github.com/ljharb/get-intrinsic"
+          },
+          "score": 3.8,
+          "checks": {
+            "Maintained": 0.0,
+            "Code-Review": 0.0,
+            "Dangerous-Workflow": 10.0,
+            "Binary-Artifacts": 10.0,
+            "SAST": 0.0,
+            "Token-Permissions": 0.0,
+            "CII-Best-Practices": 0.0,
+            "Fuzzing": 0.0,
+            "License": 10.0,
+            "Security-Policy": 10.0,
+            "Pinned-Dependencies": 0.0
+          },
+          "osv": {
+            "status": "ok",
+            "ids": []
+          }
+        },
+        {
+          "purl": "pkg:npm/get-proto@1.0.1",
+          "system": "NPM",
+          "name": "get-proto",
+          "version": "1.0.1",
+          "depth": 5,
+          "relation": "INDIRECT",
+          "repo": {
+            "status": "mapped",
+            "repo": "github.com/ljharb/get-proto"
+          },
+          "score": null,
+          "checks": {},
+          "osv": {
+            "status": "ok",
+            "ids": []
+          }
+        },
+        {
+          "purl": "pkg:npm/gopd@1.2.0",
+          "system": "NPM",
+          "name": "gopd",
+          "version": "1.2.0",
+          "depth": 5,
+          "relation": "INDIRECT",
+          "repo": {
+            "status": "mapped",
+            "repo": "github.com/ljharb/gopd"
+          },
+          "score": 3.8,
+          "checks": {
+            "Maintained": 0.0,
+            "Dangerous-Workflow": 10.0,
+            "Code-Review": 0.0,
+            "Binary-Artifacts": 10.0,
+            "SAST": 0.0,
+            "Token-Permissions": 0.0,
+            "CII-Best-Practices": 0.0,
+            "Fuzzing": 0.0,
+            "License": 10.0,
+            "Security-Policy": 10.0,
+            "Pinned-Dependencies": 0.0
+          },
+          "osv": {
+            "status": "ok",
+            "ids": []
+          }
+        },
+        {
+          "purl": "pkg:npm/has-symbols@1.1.0",
+          "system": "NPM",
+          "name": "has-symbols",
+          "version": "1.1.0",
+          "depth": 5,
+          "relation": "INDIRECT",
+          "repo": {
+            "status": "mapped",
+            "repo": "github.com/inspect-js/has-symbols"
+          },
+          "score": 3.8,
+          "checks": {
+            "Binary-Artifacts": 10.0,
+            "Code-Review": 0.0,
+            "Maintained": 0.0,
+            "Dangerous-Workflow": 10.0,
+            "SAST": 0.0,
+            "Pinned-Dependencies": 0.0,
+            "Token-Permissions": 0.0,
+            "CII-Best-Practices": 0.0,
+            "Fuzzing": 0.0,
+            "License": 10.0,
+            "Security-Policy": 10.0
+          },
+          "osv": {
+            "status": "ok",
+            "ids": []
+          }
+        },
+        {
+          "purl": "pkg:npm/hasown@2.0.4",
+          "system": "NPM",
+          "name": "hasown",
+          "version": "2.0.4",
+          "depth": 5,
+          "relation": "INDIRECT",
+          "repo": {
+            "status": "mapped",
+            "repo": "github.com/inspect-js/hasown"
+          },
+          "score": 3.8,
+          "checks": {
+            "Binary-Artifacts": 10.0,
+            "Dangerous-Workflow": 10.0,
+            "Maintained": 3.0,
+            "Pinned-Dependencies": 0.0,
+            "Code-Review": 0.0,
+            "SAST": 0.0,
+            "Token-Permissions": 0.0,
+            "CII-Best-Practices": 0.0,
+            "Fuzzing": 0.0,
+            "License": 10.0,
+            "Branch-Protection": 0.0,
+            "Security-Policy": 10.0
+          },
+          "osv": {
+            "status": "ok",
+            "ids": []
+          }
+        },
+        {
+          "purl": "pkg:npm/http-errors@2.0.1",
+          "system": "NPM",
+          "name": "http-errors",
+          "version": "2.0.1",
+          "depth": 1,
+          "relation": "DIRECT",
+          "repo": {
+            "status": "mapped",
+            "repo": "github.com/jshttp/http-errors"
+          },
+          "score": 7.2,
+          "checks": {
+            "Binary-Artifacts": 10.0,
+            "Maintained": 0.0,
+            "Code-Review": 10.0,
+            "Dependency-Update-Tool": 10.0,
+            "Dangerous-Workflow": 10.0,
+            "Pinned-Dependencies": 6.0,
+            "Token-Permissions": 10.0,
+            "Vulnerabilities": 10.0,
+            "CII-Best-Practices": 0.0,
+            "SAST": 7.0,
+            "License": 10.0,
+            "Security-Policy": 9.0,
+            "Branch-Protection": 4.0,
+            "Fuzzing": 0.0,
+            "CI-Tests": 1.0,
+            "Contributors": 10.0
+          },
+          "osv": {
+            "status": "ok",
+            "ids": []
+          }
+        },
+        {
+          "purl": "pkg:npm/iconv-lite@0.7.3",
+          "system": "NPM",
+          "name": "iconv-lite",
+          "version": "0.7.3",
+          "depth": 2,
+          "relation": "INDIRECT",
+          "repo": {
+            "status": "mapped",
+            "repo": "github.com/pillarjs/iconv-lite"
+          },
+          "score": null,
+          "checks": {},
+          "osv": {
+            "status": "ok",
+            "ids": []
+          }
+        },
+        {
+          "purl": "pkg:npm/inherits@2.0.4",
+          "system": "NPM",
+          "name": "inherits",
+          "version": "2.0.4",
+          "depth": 2,
+          "relation": "INDIRECT",
+          "repo": {
+            "status": "mapped",
+            "repo": "github.com/isaacs/inherits"
+          },
+          "score": 3.6,
+          "checks": {
+            "Maintained": 0.0,
+            "Binary-Artifacts": 10.0,
+            "Code-Review": 1.0,
+            "Dangerous-Workflow": 10.0,
+            "Token-Permissions": 0.0,
+            "CII-Best-Practices": 0.0,
+            "License": 10.0,
+            "Fuzzing": 0.0,
+            "Branch-Protection": 0.0,
+            "Security-Policy": 10.0,
+            "SAST": 0.0,
+            "Pinned-Dependencies": 0.0
+          },
+          "osv": {
+            "status": "ok",
+            "ids": []
+          }
+        },
+        {
+          "purl": "pkg:npm/ipaddr.js@1.9.1",
+          "system": "NPM",
+          "name": "ipaddr.js",
+          "version": "1.9.1",
+          "depth": 2,
+          "relation": "INDIRECT",
+          "repo": {
+            "status": "mapped",
+            "repo": "github.com/whitequark/ipaddr.js"
+          },
+          "score": 5.2,
+          "checks": {
+            "Binary-Artifacts": 10.0,
+            "Maintained": 7.0,
+            "Dangerous-Workflow": 10.0,
+            "Code-Review": 7.0,
+            "Pinned-Dependencies": 0.0,
+            "Token-Permissions": 10.0,
+            "CII-Best-Practices": 0.0,
+            "Security-Policy": 0.0,
+            "Fuzzing": 0.0,
+            "License": 10.0,
+            "Branch-Protection": 0.0,
+            "SAST": 0.0
+          },
+          "osv": {
+            "status": "ok",
+            "ids": []
+          }
+        },
+        {
+          "purl": "pkg:npm/is-promise@4.0.0",
+          "system": "NPM",
+          "name": "is-promise",
+          "version": "4.0.0",
+          "depth": 2,
+          "relation": "INDIRECT",
+          "repo": {
+            "status": "mapped",
+            "repo": "github.com/then/is-promise"
+          },
+          "score": 4.1,
+          "checks": {
+            "Binary-Artifacts": 10.0,
+            "Maintained": 0.0,
+            "Code-Review": 3.0,
+            "CII-Best-Practices": 0.0,
+            "Fuzzing": 0.0,
+            "License": 10.0,
+            "Security-Policy": 10.0,
+            "SAST": 0.0
+          },
+          "osv": {
+            "status": "ok",
+            "ids": []
+          }
+        },
+        {
+          "purl": "pkg:npm/math-intrinsics@1.1.0",
+          "system": "NPM",
+          "name": "math-intrinsics",
+          "version": "1.1.0",
+          "depth": 5,
+          "relation": "INDIRECT",
+          "repo": {
+            "status": "mapped",
+            "repo": "github.com/es-shims/math-intrinsics"
+          },
+          "score": null,
+          "checks": {},
+          "osv": {
+            "status": "ok",
+            "ids": []
+          }
+        },
+        {
+          "purl": "pkg:npm/media-typer@1.1.1",
+          "system": "NPM",
+          "name": "media-typer",
+          "version": "1.1.1",
+          "depth": 2,
+          "relation": "INDIRECT",
+          "repo": {
+            "status": "mapped",
+            "repo": "github.com/jshttp/media-typer"
+          },
+          "score": 5.6,
+          "checks": {
+            "Code-Review": 2.0,
+            "Dangerous-Workflow": 10.0,
+            "Binary-Artifacts": 10.0,
+            "Maintained": 0.0,
+            "Pinned-Dependencies": 5.0,
+            "Token-Permissions": 10.0,
+            "Dependency-Update-Tool": 10.0,
+            "CII-Best-Practices": 0.0,
+            "Vulnerabilities": 0.0,
+            "SAST": 9.0,
+            "Fuzzing": 0.0,
+            "License": 10.0,
+            "Branch-Protection": 0.0,
+            "Security-Policy": 9.0,
+            "Contributors": 10.0,
+            "CI-Tests": 7.0
+          },
+          "osv": {
+            "status": "ok",
+            "ids": []
+          }
+        },
+        {
+          "purl": "pkg:npm/merge-descriptors@2.0.0",
+          "system": "NPM",
+          "name": "merge-descriptors",
+          "version": "2.0.0",
+          "depth": 1,
+          "relation": "DIRECT",
+          "repo": {
+            "status": "mapped",
+            "repo": "github.com/sindresorhus/merge-descriptors"
+          },
+          "score": 3.4,
+          "checks": {
+            "Code-Review": 0.0,
+            "Binary-Artifacts": 10.0,
+            "SAST": 0.0,
+            "Maintained": 0.0,
+            "Token-Permissions": 0.0,
+            "Security-Policy": 9.0,
+            "Dangerous-Workflow": 10.0,
+            "CII-Best-Practices": 0.0,
+            "Fuzzing": 0.0,
+            "License": 10.0,
+            "Pinned-Dependencies": 0.0,
+            "Branch-Protection": 0.0
+          },
+          "osv": {
+            "status": "ok",
+            "ids": []
+          }
+        },
+        {
+          "purl": "pkg:npm/mime-db@1.54.0",
+          "system": "NPM",
+          "name": "mime-db",
+          "version": "1.54.0",
+          "depth": 2,
+          "relation": "INDIRECT",
+          "repo": {
+            "status": "mapped",
+            "repo": "github.com/jshttp/mime-db"
+          },
+          "score": 6.6,
+          "checks": {
+            "Binary-Artifacts": 10.0,
+            "Branch-Protection": 5.0,
+            "CI-Tests": 8.0,
+            "CII-Best-Practices": 0.0,
+            "Code-Review": 10.0,
+            "Contributors": 10.0,
+            "Dangerous-Workflow": 10.0,
+            "Dependency-Update-Tool": 10.0,
+            "Fuzzing": 0.0,
+            "License": 10.0,
+            "Maintained": 1.0,
+            "Pinned-Dependencies": 2.0,
+            "SAST": 9.0,
+            "Security-Policy": 9.0,
+            "Token-Permissions": 0.0,
+            "Vulnerabilities": 10.0
+          },
+          "osv": {
+            "status": "ok",
+            "ids": []
+          }
+        },
+        {
+          "purl": "pkg:npm/mime-types@3.0.2",
+          "system": "NPM",
+          "name": "mime-types",
+          "version": "3.0.2",
+          "depth": 1,
+          "relation": "DIRECT",
+          "repo": {
+            "status": "mapped",
+            "repo": "github.com/jshttp/mime-types"
+          },
+          "score": 6.9,
+          "checks": {
+            "Code-Review": 10.0,
+            "Maintained": 0.0,
+            "Binary-Artifacts": 10.0,
+            "Token-Permissions": 10.0,
+            "Dangerous-Workflow": 10.0,
+            "Dependency-Update-Tool": 10.0,
+            "Pinned-Dependencies": 6.0,
+            "Vulnerabilities": 10.0,
+            "CII-Best-Practices": 0.0,
+            "Fuzzing": 0.0,
+            "Branch-Protection": 0.0,
+            "SAST": 7.0,
+            "License": 10.0,
+            "Security-Policy": 9.0,
+            "CI-Tests": 1.0,
+            "Contributors": 10.0
+          },
+          "osv": {
+            "status": "ok",
+            "ids": []
+          }
+        },
+        {
+          "purl": "pkg:npm/ms@2.1.3",
+          "system": "NPM",
+          "name": "ms",
+          "version": "2.1.3",
+          "depth": 2,
+          "relation": "INDIRECT",
+          "repo": {
+            "status": "mapped",
+            "repo": "github.com/vercel/ms"
+          },
+          "score": 5.0,
+          "checks": {
+            "Code-Review": 10.0,
+            "Maintained": 0.0,
+            "Dangerous-Workflow": 10.0,
+            "Binary-Artifacts": 10.0,
+            "Token-Permissions": 0.0,
+            "CII-Best-Practices": 0.0,
+            "Fuzzing": 0.0,
+            "License": 10.0,
+            "Pinned-Dependencies": 0.0,
+            "Security-Policy": 10.0,
+            "SAST": 0.0
+          },
+          "osv": {
+            "status": "ok",
+            "ids": []
+          }
+        },
+        {
+          "purl": "pkg:npm/negotiator@1.1.0",
+          "system": "NPM",
+          "name": "negotiator",
+          "version": "1.1.0",
+          "depth": 2,
+          "relation": "INDIRECT",
+          "repo": {
+            "status": "mapped",
+            "repo": "github.com/jshttp/negotiator"
+          },
+          "score": 6.9,
+          "checks": {
+            "Code-Review": 6.0,
+            "Dangerous-Workflow": 10.0,
+            "Token-Permissions": 10.0,
+            "Binary-Artifacts": 10.0,
+            "Maintained": 3.0,
+            "Pinned-Dependencies": 4.0,
+            "Vulnerabilities": 10.0,
+            "CII-Best-Practices": 0.0,
+            "SAST": 8.0,
+            "License": 10.0,
+            "Security-Policy": 9.0,
+            "Dependency-Update-Tool": 10.0,
+            "Branch-Protection": 0.0,
+            "Fuzzing": 0.0,
+            "CI-Tests": 5.0,
+            "Contributors": 10.0
+          },
+          "osv": {
+            "status": "ok",
+            "ids": []
+          }
+        },
+        {
+          "purl": "pkg:npm/object-inspect@1.13.4",
+          "system": "NPM",
+          "name": "object-inspect",
+          "version": "1.13.4",
+          "depth": 3,
+          "relation": "INDIRECT",
+          "repo": {
+            "status": "mapped",
+            "repo": "github.com/inspect-js/object-inspect"
+          },
+          "score": 5.1,
+          "checks": {
+            "Code-Review": 1.0,
+            "Dangerous-Workflow": 10.0,
+            "Maintained": 10.0,
+            "Binary-Artifacts": 10.0,
+            "Token-Permissions": 0.0,
+            "CII-Best-Practices": 0.0,
+            "Fuzzing": 0.0,
+            "License": 10.0,
+            "Pinned-Dependencies": 0.0,
+            "Security-Policy": 10.0,
+            "SAST": 0.0
+          },
+          "osv": {
+            "status": "ok",
+            "ids": []
+          }
+        },
+        {
+          "purl": "pkg:npm/on-finished@2.4.2",
+          "system": "NPM",
+          "name": "on-finished",
+          "version": "2.4.2",
+          "depth": 1,
+          "relation": "DIRECT",
+          "repo": {
+            "status": "mapped",
+            "repo": "github.com/jshttp/on-finished"
+          },
+          "score": 7.1,
+          "checks": {
+            "Code-Review": 4.0,
+            "Dependency-Update-Tool": 10.0,
+            "Binary-Artifacts": 10.0,
+            "Maintained": 7.0,
+            "Dangerous-Workflow": 10.0,
+            "Token-Permissions": 10.0,
+            "Pinned-Dependencies": 5.0,
+            "Vulnerabilities": 10.0,
+            "License": 10.0,
+            "CII-Best-Practices": 0.0,
+            "Packaging": 10.0,
+            "SAST": 7.0,
+            "Fuzzing": 0.0,
+            "Branch-Protection": 0.0,
+            "Security-Policy": 9.0,
+            "CI-Tests": 3.0,
+            "Contributors": 10.0
+          },
+          "osv": {
+            "status": "ok",
+            "ids": []
+          }
+        },
+        {
+          "purl": "pkg:npm/once@1.4.0",
+          "system": "NPM",
+          "name": "once",
+          "version": "1.4.0",
+          "depth": 1,
+          "relation": "DIRECT",
+          "repo": {
+            "status": "mapped",
+            "repo": "github.com/isaacs/once"
+          },
+          "score": 3.6,
+          "checks": {
+            "Code-Review": 1.0,
+            "Maintained": 0.0,
+            "Dangerous-Workflow": 10.0,
+            "Binary-Artifacts": 10.0,
+            "Token-Permissions": 0.0,
+            "Pinned-Dependencies": 0.0,
+            "CII-Best-Practices": 0.0,
+            "Fuzzing": 0.0,
+            "License": 10.0,
+            "Branch-Protection": 0.0,
+            "Security-Policy": 10.0,
+            "SAST": 0.0
+          },
+          "osv": {
+            "status": "ok",
+            "ids": []
+          }
+        },
+        {
+          "purl": "pkg:npm/parseurl@1.3.3",
+          "system": "NPM",
+          "name": "parseurl",
+          "version": "1.3.3",
+          "depth": 1,
+          "relation": "DIRECT",
+          "repo": {
+            "status": "mapped",
+            "repo": "github.com/pillarjs/parseurl"
+          },
+          "score": null,
+          "checks": {},
+          "osv": {
+            "status": "ok",
+            "ids": []
+          }
+        },
+        {
+          "purl": "pkg:npm/path-to-regexp@8.4.2",
+          "system": "NPM",
+          "name": "path-to-regexp",
+          "version": "8.4.2",
+          "depth": 2,
+          "relation": "INDIRECT",
+          "repo": {
+            "status": "mapped",
+            "repo": "github.com/pillarjs/path-to-regexp"
+          },
+          "score": 7.1,
+          "checks": {
+            "Binary-Artifacts": 10.0,
+            "Branch-Protection": 1.0,
+            "CI-Tests": 9.0,
+            "CII-Best-Practices": 0.0,
+            "Code-Review": 5.0,
+            "Contributors": 10.0,
+            "Dangerous-Workflow": 10.0,
+            "Dependency-Update-Tool": 10.0,
+            "Fuzzing": 0.0,
+            "License": 10.0,
+            "Maintained": 4.0,
+            "Pinned-Dependencies": 3.0,
+            "SAST": 9.0,
+            "Security-Policy": 9.0,
+            "Token-Permissions": 10.0,
+            "Vulnerabilities": 10.0
+          },
+          "osv": {
+            "status": "ok",
+            "ids": []
+          }
+        },
+        {
+          "purl": "pkg:npm/proxy-addr@2.0.8",
+          "system": "NPM",
+          "name": "proxy-addr",
+          "version": "2.0.8",
+          "depth": 1,
+          "relation": "DIRECT",
+          "repo": {
+            "status": "mapped",
+            "repo": "github.com/jshttp/proxy-addr"
+          },
+          "score": 7.3,
+          "checks": {
+            "Maintained": 8.0,
+            "Binary-Artifacts": 10.0,
+            "Dependency-Update-Tool": 10.0,
+            "Code-Review": 5.0,
+            "Dangerous-Workflow": 10.0,
+            "Pinned-Dependencies": 5.0,
+            "Token-Permissions": 10.0,
+            "Vulnerabilities": 10.0,
+            "CII-Best-Practices": 0.0,
+            "License": 10.0,
+            "SAST": 8.0,
+            "Branch-Protection": 0.0,
+            "Fuzzing": 0.0,
+            "Security-Policy": 9.0,
+            "Contributors": 10.0,
+            "CI-Tests": 6.0
+          },
+          "osv": {
+            "status": "ok",
+            "ids": []
+          }
+        },
+        {
+          "purl": "pkg:npm/qs@6.17.1",
+          "system": "NPM",
+          "name": "qs",
+          "version": "6.17.1",
+          "depth": 1,
+          "relation": "DIRECT",
+          "repo": {
+            "status": "mapped",
+            "repo": "github.com/ljharb/qs"
+          },
+          "score": 5.8,
+          "checks": {
+            "Code-Review": 1.0,
+            "Dangerous-Workflow": 10.0,
+            "Maintained": 10.0,
+            "Binary-Artifacts": 10.0,
+            "Security-Policy": 10.0,
+            "Token-Permissions": 0.0,
+            "Pinned-Dependencies": 0.0,
+            "CII-Best-Practices": 5.0,
+            "Fuzzing": 0.0,
+            "License": 10.0
+          },
+          "osv": {
+            "status": "ok",
+            "ids": []
+          }
+        },
+        {
+          "purl": "pkg:npm/range-parser@1.3.0",
+          "system": "NPM",
+          "name": "range-parser",
+          "version": "1.3.0",
+          "depth": 1,
+          "relation": "DIRECT",
+          "repo": {
+            "status": "mapped",
+            "repo": "github.com/jshttp/range-parser"
+          },
+          "score": 6.7,
+          "checks": {
+            "Code-Review": 5.0,
+            "Maintained": 8.0,
+            "Dangerous-Workflow": 10.0,
+            "Binary-Artifacts": 10.0,
+            "Token-Permissions": 10.0,
+            "CII-Best-Practices": 0.0,
+            "Fuzzing": 0.0,
+            "License": 10.0,
+            "Branch-Protection": 0.0,
+            "Security-Policy": 9.0,
+            "Pinned-Dependencies": 6.0,
+            "SAST": 7.0
+          },
+          "osv": {
+            "status": "ok",
+            "ids": []
+          }
+        },
+        {
+          "purl": "pkg:npm/raw-body@3.0.2",
+          "system": "NPM",
+          "name": "raw-body",
+          "version": "3.0.2",
+          "depth": 2,
+          "relation": "INDIRECT",
+          "repo": {
+            "status": "mapped",
+            "repo": "github.com/stream-utils/raw-body"
+          },
+          "score": 6.3,
+          "checks": {
+            "Code-Review": 0.0,
+            "Binary-Artifacts": 10.0,
+            "Dangerous-Workflow": 10.0,
+            "Security-Policy": 10.0,
+            "Maintained": 1.0,
+            "Dependency-Update-Tool": 10.0,
+            "Pinned-Dependencies": 5.0,
+            "Token-Permissions": 10.0,
+            "CII-Best-Practices": 0.0,
+            "Vulnerabilities": 4.0,
+            "SAST": 9.0,
+            "Fuzzing": 0.0,
+            "License": 10.0,
+            "Branch-Protection": 3.0,
+            "CI-Tests": 10.0,
+            "Contributors": 10.0
+          },
+          "osv": {
+            "status": "ok",
+            "ids": []
+          }
+        },
+        {
+          "purl": "pkg:npm/router@2.2.0",
+          "system": "NPM",
+          "name": "router",
+          "version": "2.2.0",
+          "depth": 1,
+          "relation": "DIRECT",
+          "repo": {
+            "status": "mapped",
+            "repo": "github.com/pillarjs/router"
+          },
+          "score": 7.8,
+          "checks": {
+            "Dependency-Update-Tool": 10.0,
+            "Binary-Artifacts": 10.0,
+            "Code-Review": 8.0,
+            "Maintained": 10.0,
+            "Dangerous-Workflow": 10.0,
+            "Pinned-Dependencies": 6.0,
+            "Token-Permissions": 10.0,
+            "Vulnerabilities": 10.0,
+            "CII-Best-Practices": 0.0,
+            "License": 10.0,
+            "SAST": 8.0,
+            "Packaging": 10.0,
+            "Fuzzing": 0.0,
+            "Branch-Protection": 0.0,
+            "Security-Policy": 9.0,
+            "CI-Tests": 6.0,
+            "Contributors": 10.0
+          },
+          "osv": {
+            "status": "ok",
+            "ids": []
+          }
+        },
+        {
+          "purl": "pkg:npm/safer-buffer@2.1.2",
+          "system": "NPM",
+          "name": "safer-buffer",
+          "version": "2.1.2",
+          "depth": 3,
+          "relation": "INDIRECT",
+          "repo": {
+            "status": "mapped",
+            "repo": "github.com/chalker/safer-buffer"
+          },
+          "score": null,
+          "checks": {},
+          "osv": {
+            "status": "ok",
+            "ids": []
+          }
+        },
+        {
+          "purl": "pkg:npm/send@1.2.1",
+          "system": "NPM",
+          "name": "send",
+          "version": "1.2.1",
+          "depth": 1,
+          "relation": "DIRECT",
+          "repo": {
+            "status": "mapped",
+            "repo": "github.com/pillarjs/send"
+          },
+          "score": 6.8,
+          "checks": {
+            "Binary-Artifacts": 10.0,
+            "Dependency-Update-Tool": 10.0,
+            "Maintained": 0.0,
+            "Pinned-Dependencies": 3.0,
+            "Code-Review": 10.0,
+            "Dangerous-Workflow": 10.0,
+            "Token-Permissions": 10.0,
+            "Vulnerabilities": 10.0,
+            "CII-Best-Practices": 0.0,
+            "SAST": 7.0,
+            "License": 10.0,
+            "Fuzzing": 0.0,
+            "Security-Policy": 9.0,
+            "Branch-Protection": 0.0,
+            "CI-Tests": 2.0,
+            "Contributors": 10.0
+          },
+          "osv": {
+            "status": "ok",
+            "ids": []
+          }
+        },
+        {
+          "purl": "pkg:npm/serve-static@2.2.1",
+          "system": "NPM",
+          "name": "serve-static",
+          "version": "2.2.1",
+          "depth": 1,
+          "relation": "DIRECT",
+          "repo": {
+            "status": "mapped",
+            "repo": "github.com/expressjs/serve-static"
+          },
+          "score": 7.0,
+          "checks": {
+            "Code-Review": 10.0,
+            "Maintained": 1.0,
+            "Binary-Artifacts": 10.0,
+            "Dependency-Update-Tool": 10.0,
+            "Token-Permissions": 10.0,
+            "Pinned-Dependencies": 6.0,
+            "Dangerous-Workflow": 10.0,
+            "Vulnerabilities": 10.0,
+            "CII-Best-Practices": 0.0,
+            "SAST": 7.0,
+            "License": 10.0,
+            "Fuzzing": 0.0,
+            "Branch-Protection": 0.0,
+            "Security-Policy": 10.0,
+            "CI-Tests": 0.0,
+            "Contributors": 10.0
+          },
+          "osv": {
+            "status": "ok",
+            "ids": []
+          }
+        },
+        {
+          "purl": "pkg:npm/setprototypeof@1.2.0",
+          "system": "NPM",
+          "name": "setprototypeof",
+          "version": "1.2.0",
+          "depth": 2,
+          "relation": "INDIRECT",
+          "repo": {
+            "status": "mapped",
+            "repo": "github.com/wesleytodd/setprototypeof"
+          },
+          "score": 3.2,
+          "checks": {
+            "Binary-Artifacts": 10.0,
+            "Maintained": 0.0,
+            "Code-Review": 2.0,
+            "CII-Best-Practices": 0.0,
+            "Fuzzing": 0.0,
+            "License": 10.0,
+            "Security-Policy": 9.0,
+            "Branch-Protection": 0.0,
+            "SAST": 0.0
+          },
+          "osv": {
+            "status": "ok",
+            "ids": []
+          }
+        },
+        {
+          "purl": "pkg:npm/side-channel@1.1.1",
+          "system": "NPM",
+          "name": "side-channel",
+          "version": "1.1.1",
+          "depth": 2,
+          "relation": "INDIRECT",
+          "repo": {
+            "status": "mapped",
+            "repo": "github.com/ljharb/side-channel"
+          },
+          "score": 3.8,
+          "checks": {
+            "Maintained": 0.0,
+            "Code-Review": 0.0,
+            "Dangerous-Workflow": 10.0,
+            "Binary-Artifacts": 10.0,
+            "Pinned-Dependencies": 0.0,
+            "SAST": 0.0,
+            "Token-Permissions": 0.0,
+            "CII-Best-Practices": 0.0,
+            "Fuzzing": 0.0,
+            "License": 10.0,
+            "Security-Policy": 10.0
+          },
+          "osv": {
+            "status": "ok",
+            "ids": []
+          }
+        },
+        {
+          "purl": "pkg:npm/side-channel-list@1.0.1",
+          "system": "NPM",
+          "name": "side-channel-list",
+          "version": "1.0.1",
+          "depth": 3,
+          "relation": "INDIRECT",
+          "repo": {
+            "status": "mapped",
+            "repo": "github.com/ljharb/side-channel-list"
+          },
+          "score": null,
+          "checks": {},
+          "osv": {
+            "status": "ok",
+            "ids": []
+          }
+        },
+        {
+          "purl": "pkg:npm/side-channel-map@1.0.1",
+          "system": "NPM",
+          "name": "side-channel-map",
+          "version": "1.0.1",
+          "depth": 3,
+          "relation": "INDIRECT",
+          "repo": {
+            "status": "mapped",
+            "repo": "github.com/ljharb/side-channel-map"
+          },
+          "score": null,
+          "checks": {},
+          "osv": {
+            "status": "ok",
+            "ids": []
+          }
+        },
+        {
+          "purl": "pkg:npm/side-channel-weakmap@1.0.2",
+          "system": "NPM",
+          "name": "side-channel-weakmap",
+          "version": "1.0.2",
+          "depth": 3,
+          "relation": "INDIRECT",
+          "repo": {
+            "status": "mapped",
+            "repo": "github.com/ljharb/side-channel-weakmap"
+          },
+          "score": null,
+          "checks": {},
+          "osv": {
+            "status": "ok",
+            "ids": []
+          }
+        },
+        {
+          "purl": "pkg:npm/statuses@2.0.2",
+          "system": "NPM",
+          "name": "statuses",
+          "version": "2.0.2",
+          "depth": 1,
+          "relation": "DIRECT",
+          "repo": {
+            "status": "mapped",
+            "repo": "github.com/jshttp/statuses"
+          },
+          "score": 7.1,
+          "checks": {
+            "Code-Review": 8.0,
+            "Binary-Artifacts": 10.0,
+            "Maintained": 0.0,
+            "Dangerous-Workflow": 10.0,
+            "Pinned-Dependencies": 6.0,
+            "Token-Permissions": 10.0,
+            "Dependency-Update-Tool": 10.0,
+            "CII-Best-Practices": 0.0,
+            "Vulnerabilities": 10.0,
+            "License": 10.0,
+            "SAST": 9.0,
+            "Fuzzing": 0.0,
+            "Branch-Protection": 0.0,
+            "Security-Policy": 9.0,
+            "Contributors": 10.0,
+            "CI-Tests": 9.0
+          },
+          "osv": {
+            "status": "ok",
+            "ids": []
+          }
+        },
+        {
+          "purl": "pkg:npm/toidentifier@1.0.1",
+          "system": "NPM",
+          "name": "toidentifier",
+          "version": "1.0.1",
+          "depth": 2,
+          "relation": "INDIRECT",
+          "repo": {
+            "status": "mapped",
+            "repo": "github.com/component/toidentifier"
+          },
+          "score": 2.8,
+          "checks": {
+            "Code-Review": 0.0,
+            "Binary-Artifacts": 10.0,
+            "Dangerous-Workflow": 10.0,
+            "Maintained": 0.0,
+            "Token-Permissions": 0.0,
+            "SAST": 0.0,
+            "CII-Best-Practices": 0.0,
+            "Security-Policy": 0.0,
+            "Fuzzing": 0.0,
+            "License": 10.0,
+            "Branch-Protection": 0.0,
+            "Pinned-Dependencies": 0.0
+          },
+          "osv": {
+            "status": "ok",
+            "ids": []
+          }
+        },
+        {
+          "purl": "pkg:npm/type-is@2.1.0",
+          "system": "NPM",
+          "name": "type-is",
+          "version": "2.1.0",
+          "depth": 1,
+          "relation": "DIRECT",
+          "repo": {
+            "status": "mapped",
+            "repo": "github.com/jshttp/type-is"
+          },
+          "score": 6.8,
+          "checks": {
+            "Dangerous-Workflow": 10.0,
+            "Binary-Artifacts": 10.0,
+            "Maintained": 4.0,
+            "Code-Review": 7.0,
+            "Pinned-Dependencies": 2.0,
+            "Token-Permissions": 10.0,
+            "CII-Best-Practices": 0.0,
+            "Dependency-Update-Tool": 10.0,
+            "Vulnerabilities": 10.0,
+            "SAST": 7.0,
+            "Fuzzing": 0.0,
+            "Security-Policy": 9.0,
+            "License": 10.0,
+            "Branch-Protection": 0.0,
+            "CI-Tests": 4.0,
+            "Contributors": 10.0
+          },
+          "osv": {
+            "status": "ok",
+            "ids": []
+          }
+        },
+        {
+          "purl": "pkg:npm/unpipe@1.0.0",
+          "system": "NPM",
+          "name": "unpipe",
+          "version": "1.0.0",
+          "depth": 3,
+          "relation": "INDIRECT",
+          "repo": {
+            "status": "mapped",
+            "repo": "github.com/stream-utils/unpipe"
+          },
+          "score": 2.0,
+          "checks": {
+            "SAST": 0.0,
+            "Maintained": 0.0,
+            "Code-Review": 0.0,
+            "Binary-Artifacts": 10.0,
+            "CII-Best-Practices": 0.0,
+            "Security-Policy": 0.0,
+            "Fuzzing": 0.0,
+            "License": 10.0,
+            "Branch-Protection": 0.0
+          },
+          "osv": {
+            "status": "ok",
+            "ids": []
+          }
+        },
+        {
+          "purl": "pkg:npm/vary@1.1.2",
+          "system": "NPM",
+          "name": "vary",
+          "version": "1.1.2",
+          "depth": 1,
+          "relation": "DIRECT",
+          "repo": {
+            "status": "mapped",
+            "repo": "github.com/jshttp/vary"
+          },
+          "score": 6.4,
+          "checks": {
+            "Code-Review": 3.0,
+            "Binary-Artifacts": 10.0,
+            "Maintained": 4.0,
+            "Dangerous-Workflow": 10.0,
+            "Token-Permissions": 10.0,
+            "CII-Best-Practices": 0.0,
+            "Vulnerabilities": 6.0,
+            "SAST": 7.0,
+            "License": 10.0,
+            "Fuzzing": 0.0,
+            "Dependency-Update-Tool": 10.0,
+            "Security-Policy": 9.0,
+            "Branch-Protection": 0.0,
+            "Pinned-Dependencies": 5.0,
+            "CI-Tests": 4.0,
+            "Contributors": 10.0
+          },
+          "osv": {
+            "status": "ok",
+            "ids": []
+          }
+        },
+        {
+          "purl": "pkg:npm/wrappy@1.0.2",
+          "system": "NPM",
+          "name": "wrappy",
+          "version": "1.0.2",
+          "depth": 2,
+          "relation": "INDIRECT",
+          "repo": {
+            "status": "mapped",
+            "repo": "github.com/npm/wrappy"
+          },
+          "score": 3.7,
+          "checks": {
+            "Binary-Artifacts": 10.0,
+            "Code-Review": 1.0,
+            "Maintained": 0.0,
+            "CII-Best-Practices": 0.0,
+            "Fuzzing": 0.0,
+            "License": 10.0,
+            "Security-Policy": 10.0,
+            "SAST": 0.0
+          },
+          "osv": {
+            "status": "ok",
+            "ids": []
+          }
+        }
+      ]
+    }
+  ]
+}

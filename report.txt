@@ -1,0 +1,68 @@
+Inherited supply chain risk - small sample
+
+Collected: 2026-12-05T16:02:15.812037Z
+Sample: Flask 3.1.3 (PyPI), Requests 2.34.2 (PyPI), Express 5.3.0 (npm)
+
+This is a convenience sample, not an ecosystem prevalence estimate.
+Scorecard scores describe current repository practices, not release-time practices.
+OSV matches are public advisory matches, not proof of exploitability.
+A missing score is unknown, never zero.
+
+Root | Root score | Deps (direct/transitive) | Unknown scores | Low scores (<5) | OSV matches | Unknown OSV
+--- | ---: | ---: | ---: | ---: | ---: | ---:
+pkg:pypi/flask@3.1.3 | 7.1 | 6 (6/0) | 3 | 0 | 0 | 0
+pkg:pypi/requests@2.34.2 | 7.7 | 4 (4/0) | 1 | 0 | 0 | 0
+pkg:npm/express@5.3.0 | 8.9 | 67 (28/39) | 17 | 20 | 0 | 0
+
+Low-score dependencies:
+
+pkg:npm/express@5.3.0
+  - pkg:npm/ee-first@1.1.1  score=2.0  repo=github.com/jonathanong/ee-first
+  - pkg:npm/escape-html@1.0.3  score=2.0  repo=github.com/component/escape-html
+  - pkg:npm/unpipe@1.0.0  score=2.0  repo=github.com/stream-utils/unpipe
+  - pkg:npm/cookie-signature@1.2.2  score=2.3  repo=github.com/visionmedia/node-cookie-signature
+  - pkg:npm/bytes@3.1.2  score=2.8  repo=github.com/visionmedia/bytes.js
+  - pkg:npm/debug@4.4.3  score=2.8  repo=github.com/debug-js/debug
+  - pkg:npm/depd@2.0.0  score=2.8  repo=github.com/dougwilson/nodejs-depd
+  - pkg:npm/toidentifier@1.0.1  score=2.8  repo=github.com/component/toidentifier
+  - pkg:npm/generator-function@2.0.1  score=3.1  repo=github.com/timothygu/generator-function
+  - pkg:npm/setprototypeof@1.2.0  score=3.2  repo=github.com/wesleytodd/setprototypeof
+  - pkg:npm/merge-descriptors@2.0.0  score=3.4  repo=github.com/sindresorhus/merge-descriptors
+  - pkg:npm/inherits@2.0.4  score=3.6  repo=github.com/isaacs/inherits
+  - pkg:npm/once@1.4.0  score=3.6  repo=github.com/isaacs/once
+  - pkg:npm/wrappy@1.0.2  score=3.7  repo=github.com/npm/wrappy
+  - pkg:npm/get-intrinsic@1.3.1  score=3.8  repo=github.com/ljharb/get-intrinsic
+  - pkg:npm/gopd@1.2.0  score=3.8  repo=github.com/ljharb/gopd
+  - pkg:npm/has-symbols@1.1.0  score=3.8  repo=github.com/inspect-js/has-symbols
+  - pkg:npm/hasown@2.0.4  score=3.8  repo=github.com/inspect-js/hasown
+  - pkg:npm/side-channel@1.1.1  score=3.8  repo=github.com/ljharb/side-channel
+  - pkg:npm/is-promise@4.0.0  score=4.1  repo=github.com/then/is-promise
+
+OSV matches:
+
+  None in this sample.
+
+Weak packages shared by at least two roots:
+
+  None in this sample.
+
+Scorecard checks most often below 5 (unique repositories):
+
+Check | Below 5 | Assessed
+--- | ---: | ---:
+CII-Best-Practices | 53 | 56
+Fuzzing | 50 | 56
+Branch-Protection | 40 | 45
+Maintained | 39 | 56
+Code-Review | 35 | 56
+SAST | 27 | 55
+Pinned-Dependencies | 26 | 48
+Token-Permissions | 18 | 48
+Security-Policy | 10 | 56
+CI-Tests | 9 | 26
+
+Limitations:
+- Dependency edges come from deps.dev, not an installed runtime.
+- Repository mappings can be missing or ambiguous; those scores stay unknown.
+- Scorecard does not score every repository, and its aggregate is not a probability of compromise.
+- OSV may return no advisory for a package that is still risky or unreachable code.

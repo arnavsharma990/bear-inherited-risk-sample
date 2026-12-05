@@ -1,0 +1,7 @@
+cache/
+.tools/
+.venv/
+__pycache__/
+*.pyc
+guac-server.log
+guac-ingest.log
