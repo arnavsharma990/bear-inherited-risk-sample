@@ -1,5 +1,10 @@
 # Inherited Supply Chain Risk — Dependency Analysis
 
+> **Superseded for the application.** This proof of concept is kept for history.
+> The expanded, reproducible pipeline with four ecosystems, depth analysis,
+> committed outputs, Syft/GUAC integration and tests is at
+> <https://github.com/arnavsharma990/bear-inherited-risk-pipeline>.
+
 A small, reproducible proof of concept exploring how well-scored open-source projects can inherit security risks through their dependencies.
 
 **Related project:** [OpenSSF BEAR Mentorship — Measuring Inherited Supply Chain Risk Across Open Source Ecosystems](https://mentorship.linuxfoundation.org/programs/fa3d8ae0-1ee1-4589-9d9e-00a9b3edd61a)
